@@ -1,0 +1,10 @@
+openai>=1.0.0
+anthropic
+transformers
+torch
+langchain
+langchain-openai
+huggingface-hub
+python-dotenv
+jupyter
+notebook
